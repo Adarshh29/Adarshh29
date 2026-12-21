@@ -1,8 +1,8 @@
 # Hi, I'm Adarsh
 
-Software developer in Pune, India, building backend systems and AI tools. I started in web (3+ years of freelance Webflow work for B2B SaaS, travel, insurance and large-brand clients) and I'm now focused on backend engineering and AI, especially tools that help people in the medical field.
+**Software developer in Pune.** You bring the idea, I make it come to life: products, backends, AI tools and websites, taken from a rough sketch to something people can actually use.
 
-I'm also doing a graduate programme in Communication Management at SIMC Pune (2025-27).
+I started out building sites for startups and big brands (3+ years of freelance work across B2B SaaS, travel and insurance), and now I spend most of my time on backend engineering and AI. Symbiosis Institute of Technology (SIT) Pune, class of 2024.
 
 ## What I'm building
 
