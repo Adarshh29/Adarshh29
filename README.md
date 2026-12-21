@@ -24,7 +24,7 @@ If it starts as "what if there was a thing that...", I'm probably already sketch
 
 `TypeScript` `Node.js` `Hono` `MCP` `PostgreSQL` `Astro` `Docker` `Cloudflare Workers (staging)`
 
-Live beta, being tested with partner clients. The code is private, the story isn't: **[see it live](https://cairn-web-nine.vercel.app/)** · **[read the case study, including what broke](https://adarshsingh.net/engineering/cairn/)**
+Live beta, being tested with partner clients. The code is private, the story isn't: **[see it live](https://cairn-web-nine.vercel.app/)** · **[how it's built](https://github.com/Adarshh29/cairn-showcase)** · **[the case study, including what broke](https://adarshsingh.net/engineering/cairn/)**
 
 ---
 
