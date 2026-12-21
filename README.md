@@ -1,8 +1,12 @@
 # Hi, I'm Adarsh 👋
 
-**You bring the idea, I make it come to life.** Products, backends, AI tools and websites, from rough sketch to live.
+**You bring the idea, I make it come to life.**
 
-By day I build Java APIs for banks at Oracle. After hours I build my own products and ship websites for startups. Two cats supervise.
+I'm a software developer at Oracle, and I just really love building things. I started with websites, making them move, respond and feel alive. Then I wanted to build what sits behind them too, so now I make apps, backends and whole products.
+
+The latest one is **[Cairn](https://cairn-web-nine.vercel.app/)**: you bring your own AI, and it runs your website for you.
+
+If it starts as "what if there was a thing that...", I'm probably already sketching it. Two cats supervise.
 
 [Portfolio](https://adarshsingh.net) · [LinkedIn](https://www.linkedin.com/in/adarsh-singh-498a6b201) · [Email](mailto:singhadarsh.tech@gmail.com)
 
